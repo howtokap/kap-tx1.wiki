@@ -1,5 +1,5 @@
 Welcome to the kap-tx1 wiki!
 
-[[Project To-Do Items.|ProjectToDoList]]
+[[Project To-Do Items.|Project To Do List]]
 
 
