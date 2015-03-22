@@ -100,8 +100,15 @@ Now that the project code is in place, we should be able to compile it.  At this
 
 A new Arduino window should open, containing the project source code.
 
-* Click the compile icon.  Near the top of the IDE, there's a line of action icons.  The compile icon is the one on the far left -- a check mark in a circle.
-* adsf
+* Click the compile icon.  Near the top of the IDE, there's a line of icons.  The compile icon is the one on the far left: a check mark in a circle.
+
+Compilation takes a few seconds.  After, the status message, "Done compiling." appears near the bottom of the IDE.  Below that is the output from the compiler:
+
+```bash
+Sketch uses 19,814 bytes (61%) of program storage space. Maximum is 32,256 bytes.
+Global variables use 1,888 bytes (92%) of dynamic memory, leaving 160 bytes for local variables. Maximum is 2,048 bytes.
+Low memory available, stability problems may occur.
+```
 
 ### Download and Install Sparkfun Pro Micro support
 
