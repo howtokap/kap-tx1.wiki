@@ -5,7 +5,7 @@ The overall process is fairly straighforward:
 * Install GFX and SHARP Memory Display libraries from Adafruit.
 * Install support for Sparkfun's Pro Micro Arduino.
 * Download the project files 
-* Compile and Download the project to the target system.
+* Compile the project and download code to the target system.
 
 Someone with experience developing software might find the above instructions sufficient.  But in order to make this project available to non-programmers, the instructions below provide step-by-step instructions with links to the relevant components.
 
