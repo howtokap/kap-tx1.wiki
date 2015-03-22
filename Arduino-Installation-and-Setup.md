@@ -19,7 +19,31 @@ I recommend using the most current version available.  At the time of this writi
 
 ### Install Arduino
 
+Use the Getting Started instructions found on Arduino's site to install the software: http://arduino.cc/en/Guide/HomePage
 
+There are links there for Windows, Mac and various linux distributions.  Use whichever one applies to your case.
+
+**Note: The rest of this section applies to linux installations.  Please skip it if you are using Windows or Mac.**
+
+Installing for linux (and Ubuntu 14.04 in particular, which I use) is a little more complicated than you might expect.  This is due to the fact that you have to install an older version first, then update the installation with the package downloaded earlier.  So here are the detailed steps I followed:
+
+```bash
+sudo apt-get install arduino arduino-core
+arduino
+```
+At this point you will see a dialog box asking if you want to add your user to the dialout group.  Click 'add'.  This gives your user id permission to open the serial port, which is key to downloading code later.
+
+```bash
+cd ~/Downloads  # where you saved the downloaded Arduino files
+tar xf arduino-1.6.1-linux64.tar.xz        # use the name of the file you downloaded
+cd /usr/share
+sudo mv arduino arduino-old                # move the old stuff out of the way
+sudo mv ~/Downloads/arduino-1.6.1 arduino  # use name based on the version you downloaded
+cd /usr/bin
+sudo mv arduino arduino-old                # move old executable out of the way
+sudo ln -s /usr/share/arduino/arduino arduino  # create link to new executable
+```
+Now would be a good time to log out and log back in so that dialout group setting takes effect.
 
 ### Launch Arduino
 
