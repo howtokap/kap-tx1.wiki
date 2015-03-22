@@ -156,7 +156,7 @@ Sparkfun publishes a good troubleshooting guide: https://learn.sparkfun.com/tuto
 
 If you are using Ubuntu 14.04 (or similar) OS, you may see a problem where the following error occurs: 'can't open device "/dev/ttyACM0": Device or resource busy'  This isn't described in the troubleshooting guide from Sparkfun but I found the cause and a solution.  The cause is interference from the Modem Manager.  That process opens the serial port before the Arduino IDE gets a chance.  
 
-To resolve it, I uninstalled this unnecessary component:\
+To resolve it, I uninstalled this unnecessary component:
 
 ```bash
 sudo apt-get purge modemmanager
