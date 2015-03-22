@@ -11,7 +11,15 @@ Someone with experience developing software might find the above instructions su
 
 ### Download the Arduino IDE
 
+* Visit the home page for Arduino: http://www.arduino.cc/
+* Click the Download link in the menu bar near the top of the page.
+* Select the appropriate installer for your operating system.  Download it.
+
+I recommend using the most current version available.  At the time of this writing, March 2015, this is 1.6.1
+
 ### Install Arduino
+
+
 
 ### Launch Arduino
 
