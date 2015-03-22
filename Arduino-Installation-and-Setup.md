@@ -47,7 +47,13 @@ Now would be a good time to log out and log back in so that dialout group settin
 
 ### Launch Arduino
 
+* Launch the Arduino IDE
+
+You should now see the Arduino IDE Window with a new, blank "sketch" (program).
+
 ### Download and Install GFX libraries
+
+TODO.
 
 ### Download the kap-tx1 project files
 
