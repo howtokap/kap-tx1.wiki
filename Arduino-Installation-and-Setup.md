@@ -87,8 +87,8 @@ Now we'll get the source code for the kap-tx1 project and open it in the Arduino
 * Extract the contents to get a directory called kap-tx-master
 * Rename kap-tx-master directory to just kap-tx
 * Move the kap-tx directory into your "Arduino" folder
-     On Linux your Arduino folder is ~/Arduino/ 
-     On Windows your Arduino folder is My Documents/Arduino
+     + On Linux your Arduino folder is ~/Arduino/ 
+     + On Windows your Arduino folder is My Documents/Arduino
 
 
 ### Compile the code (test build)
