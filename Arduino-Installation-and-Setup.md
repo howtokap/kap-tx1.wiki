@@ -90,8 +90,18 @@ Now we'll get the source code for the kap-tx1 project and open it in the Arduino
      + On Linux your Arduino folder is ~/Arduino/ 
      + On Windows your Arduino folder is My Documents/Arduino
 
-
 ### Compile the code (test build)
+Now that the project code is in place, we should be able to compile it.  At this point, though, the Arduino IDE hasn't been set up to support the Sparkfun Pro Micro board.  Nonetheless, lets test the IDE and downloaded code by trying to compile it.
+
+* Start the Arduino IDE if it isn't open from previous steps.
+* Select File -> Open...
+* Navigate down from the Arduino directory into kap-tx1/Arduino/kaptx
+* Select the file kaptx.ino and click Open.
+
+A new Arduino window should open, containing the project source code.
+
+* Click the compile icon.  Near the top of the IDE, there's a line of action icons.  The compile icon is the one on the far left -- a check mark in a circle.
+* adsf
 
 ### Download and Install Sparkfun Pro Micro support
 
