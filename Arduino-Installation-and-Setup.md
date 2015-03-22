@@ -109,11 +109,55 @@ Sketch uses 19,814 bytes (61%) of program storage space. Maximum is 32,256 bytes
 Global variables use 1,888 bytes (92%) of dynamic memory, leaving 160 bytes for local variables. Maximum is 2,048 bytes.
 Low memory available, stability problems may occur.
 ```
+The actual messages will change as updates are made to the project.
 
-### Download and Install Sparkfun Pro Micro support
+This means we're able to build the software.  The next step is to install support for our actual processor board, the Sparkfun Pro Micro.
 
-### Install USB Driver for Arduino Pro Micro (Windows only)
+### Download and Install Sparkfun's Arduino Pro Micro support
+
+* Browse to Sparkfun's hookup guide for the Arduino Pro Micro: https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide
+* Search for "Installing: Windows" or "Installing: Mac & Linux" on this page.
+* For Windows users:
+  + Follow the steps 1 - 4 on that page to install the USB driver
+  + Follow the instructions on installing the Arduino Addon
+* For Mac and Linux users:
+  + Follow the instructions on installing the Arduino Addon
+
+Let's test this out now.
+* Exit the Arduino IDE
+* Plug in your Arduino Pro Micro device via USB
+* Start the Arduino IDE again
+* Open the kaptx.ino file again (File->Open...)
+* Select Tools -> Board
+  + You should now see "Sparkfun Pro Micro 5V/16MHz" and some other Sparkfun options.  
+  + Select Sparkfun Pro Micro 5V/16MHz
+* Select Tools -> Port
+  + Windows: Select the COM port with a high number (e.g. COM14)
+  + Linux: Select /dev/ttyACM0
+* Select Tools -> Programmer
+  + This should be set to AVRISP mkII
 
 ### Compile and Download to Sparkfun Pro Micro
+In theory we are now ready to compile and download the actual code.  Let's try it.  This step can be problematic so consult the troubleshooting instructions below if things go wrong.
+* Click the download icon.  (Second icon in the icon bar at the top, an arrow pointing right inside a circle.)
+* Alternatively, select File -> Download or type Control-U.
 
-Good Luck!
+The download should proceed and you will see the message "Done uploading." after a few seconds.
+
+If you see that, the Arduino is now running the project code!
+
+The code is also stored internally within the Arduino module.  So if you disconnect it and power it up, it will start running the program again, even if it isn't connected to the PC or the Arduino IDE.
+
+#### Troubleshooting the serial connection.
+
+Sparkfun publishes a good troubleshooting guide: https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/troubleshooting-and-faq
+
+If you are using Ubuntu 14.04 (or similar) OS, you may see a problem where the following error occurs: 'can't open device "/dev/ttyACM0": Device or resource busy'  This isn't described in the troubleshooting guide from Sparkfun but I found the cause and a solution.  The cause is interference from the Modem Manager.  That process opens the serial port before the Arduino IDE gets a chance.  
+
+To resolve it, I uninstalled this unnecessary component:\
+
+```bash
+sudo apt-get purge modemmanager
+```
+
+That's it.  You can now build and run the project software on the intended target board.  For questions or further discussion of this project, please email me or leave a comment on the KAP Forum: http://arch.ced.berkeley.edu/kap/discuss/index.php?p=/discussion/5325
