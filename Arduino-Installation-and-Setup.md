@@ -34,14 +34,20 @@ arduino
 At this point you will see a dialog box asking if you want to add your user to the dialout group.  Click 'add'.  This gives your user id permission to open the serial port, which is key to downloading code later.
 
 ```bash
-cd ~/Downloads  # where you saved the downloaded Arduino files
-tar xf arduino-1.6.1-linux64.tar.xz        # use the name of the file you downloaded
+# where you saved the downloaded Arduino files
+cd ~/Downloads  
+
+# use the name of the file you downloaded
+tar xf arduino-1.6.1-linux64.tar.xz    
+
+# move old arduino files out of the way, install new.
+# use filenames based on the version you downloaded.    
 cd /usr/share
-sudo mv arduino arduino-old                # move the old stuff out of the way
-sudo mv ~/Downloads/arduino-1.6.1 arduino  # use name based on the version you downloaded
+sudo mv arduino arduino-old
+sudo mv ~/Downloads/arduino-1.6.1 arduino
 cd /usr/bin
-sudo mv arduino arduino-old                # move old executable out of the way
-sudo ln -s /usr/share/arduino/arduino arduino  # create link to new executable
+sudo mv arduino arduino-old
+sudo ln -s /usr/share/arduino/arduino arduino
 ```
 Now would be a good time to log out and log back in so that dialout group setting takes effect.
 
@@ -53,9 +59,37 @@ You should now see the Arduino IDE Window with a new, blank "sketch" (program).
 
 ### Download and Install GFX libraries
 
-TODO.
+Now that we have an Arduino development environment, we need to augment it with libraries from Adafruit that provide the LCD and graphics capabilities for the KAP transmitter.
+
+**Note: in the next few steps we download .ZIP files but there's no need to extract their contents.**
+* Browse to https://github.com/adafruit/Adafruit-GFX-Library
+* Click "Download ZIP" button at the bottom of the right column.
+* Save the file Adafruit-GFX-Library-master.zip
+* Browse to https://github.com/adafruit/Adafruit_SHARP_Memory_Display
+* Click "Download ZIP" button at the bottom of the right column.
+* Save the file Adafruit_SHARP_Memory_Display-master.zip
+
+At this point, start the Arduino IDE if it isn't still open from the previous step.
+
+* In the Arduino IDE, select Sketch -> Import Library... -> Add Library...
+* select the file Adafruit-GFX-Library-master.zip we just downloaded.
+* Click OK.
+* Again, select Sketch -> Import Library... -> Add Library...
+* select the file Adafruit_SHARP_Memory_Display-master.zip, 
+* Click OK.
 
 ### Download the kap-tx1 project files
+Now we'll get the source code for the kap-tx1 project and open it in the Arduino IDE.
+
+* Visit the kap-tx1 project home page: https://github.com/howtokap/kap-tx1
+* click "Download ZIP", at the bottom of the right column.
+* Save the file kap-tx1-master.zip
+* Extract the contents to get a directory called kap-tx-master
+* Rename kap-tx-master directory to just kap-tx
+* Move the kap-tx directory into your "Arduino" folder
+     On Linux your Arduino folder is ~/Arduino/ 
+     On Windows your Arduino folder is My Documents/Arduino
+
 
 ### Compile the code (test build)
 
