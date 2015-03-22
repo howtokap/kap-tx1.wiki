@@ -138,7 +138,7 @@ Let's test this out now.
   + This should be set to AVRISP mkII
 
 ### Compile and Download to Sparkfun Pro Micro
-In theory we are now ready to compile and download the actual code.  Let's try it.  This step can be problematic so consult the troubleshooting instructions below if things go wrong.
+In theory we are now ready to compile and download the actual code.  Let's try it.  
 * Click the download icon.  (Second icon in the icon bar at the top, an arrow pointing right inside a circle.)
 * Alternatively, select File -> Download or type Control-U.
 
@@ -149,6 +149,8 @@ If you see that, the Arduino is now running the project code!
 The code is also stored internally within the Arduino module.  So if you disconnect it and power it up, it will start running the program again, even if it isn't connected to the PC or the Arduino IDE.
 
 #### Troubleshooting the serial connection.
+
+Unfortunately, getting the serial port and download process to work can be problematic.
 
 Sparkfun publishes a good troubleshooting guide: https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/troubleshooting-and-faq
 
